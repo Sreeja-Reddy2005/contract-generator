@@ -1,0 +1,55 @@
+EMPLOYMENT AGREEMENT
+
+This Employment Agreement ("Agreement") is entered into as of {{effective_date}} by and between {{company_name}} ("Employer") and {{employee_name}} ("Employee").
+
+1. POSITION AND DUTIES
+
+Employee shall serve as {{job_title}} and shall perform duties and responsibilities assigned by Employer from time to time. Employee agrees to devote reasonable skill, effort, and attention to the performance of such duties.
+
+2. COMPENSATION
+
+Employer shall pay Employee a salary of {{salary_amount}} per {{salary_frequency}}, subject to applicable deductions and withholdings.
+
+3. STANDARD TERMS AND CONDITIONS
+
+Employee shall comply with all Employer policies, maintain confidentiality of proprietary information, perform duties diligently, avoid conflicts of interest, protect Employer property, comply with applicable laws, and act in the best interests of Employer.
+
+4. TERM OF EMPLOYMENT
+
+Employment shall commence on {{start_date}} and shall continue until terminated in accordance with this Agreement.
+
+5. GOVERNING LAW
+
+This Agreement shall be governed by the laws of {{governing_law_state}}.
+
+OPTIONAL SCHEDULE A — BONUS AND INCENTIVE PLAN
+
+Employee may be eligible for performance bonuses according to Employer's bonus program. Bonus eligibility, targets, and payment terms shall be determined by Employer.
+
+OPTIONAL SCHEDULE B — REMOTE WORK ARRANGEMENT
+
+Employee may perform duties remotely from {{remote_work_location}} subject to Employer policies regarding availability, security, and performance standards.
+
+OPTIONAL SCHEDULE C — CONFIDENTIALITY AND NON-DISCLOSURE
+
+Employee shall maintain confidentiality of all confidential and proprietary information during and after employment for {{confidentiality_survival_period}} years.
+
+OPTIONAL SCHEDULE D — INTELLECTUAL PROPERTY ASSIGNMENT
+
+Any work product, inventions, software, designs, or intellectual property created during employment shall belong exclusively to Employer.
+
+OPTIONAL SCHEDULE E — NON-COMPETE AND NON-SOLICITATION
+
+Employee agrees not to compete with Employer or solicit Employer employees or customers for {{restriction_period}} following termination, to the extent permitted by law.
+
+OPTIONAL SCHEDULE F — EQUIPMENT AND COMPANY PROPERTY
+
+Employer may provide equipment including {{equipment_list}}. Employee shall use such equipment responsibly and return all company property upon termination.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement.
+
+Employer: {{company_name}}          Employee: {{employee_name}}
+
+Signature: ___________________      Signature: ___________________
+
+Date: ________________________      Date: ________________________

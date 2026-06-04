@@ -1,0 +1,54 @@
+{
+  "default_version": "1.0.0",
+  "default_last_updated": "2026-06-01",
+  "agreement_types": {
+    "rental": {
+      "aliases": ["rental", "lease", "tenant", "landlord", "residential rental agreement"],
+      "policy_files": ["rental_policies"]
+    },
+    "nda": {
+      "aliases": ["nda", "non-disclosure", "non disclosure", "confidentiality agreement"],
+      "policy_files": ["nda_policies", "mutual_policies"]
+    },
+    "mutual_nda": {
+      "aliases": ["mutual nda", "mutual non-disclosure", "mutual non disclosure"],
+      "policy_files": ["mutual_policies", "nda_policies"]
+    },
+    "employment": {
+      "aliases": ["employment", "employee", "employer", "employment agreement"],
+      "policy_files": ["employee_policies"]
+    },
+    "vendor": {
+      "aliases": ["vendor", "supplier", "vendor supplier", "master services agreement", "msa"],
+      "policy_files": ["vendor_supplier_polices"]
+    },
+    "saas": {
+      "aliases": ["saas", "software as a service", "subscription agreement", "hosted software"],
+      "policy_files": ["saas_policies"]
+    },
+    "service": {
+      "aliases": ["service agreement", "services agreement", "professional services"],
+      "policy_files": ["service_policies"]
+    },
+    "partnership": {
+      "aliases": ["partnership", "joint venture"],
+      "policy_files": ["partnership_policies"]
+    },
+    "consulting": {
+      "aliases": ["consulting", "consultant", "consulting agreement"],
+      "policy_files": ["consulting_policies"]
+    },
+    "licensing": {
+      "aliases": ["licensing", "license agreement", "ip license"],
+      "policy_files": ["licensing_policies"]
+    },
+    "loan": {
+      "aliases": ["loan", "credit agreement", "financing agreement"],
+      "policy_files": ["loan_policies"]
+    },
+    "franchise": {
+      "aliases": ["franchise", "franchise agreement"],
+      "policy_files": ["franchise_policies"]
+    }
+  }
+}

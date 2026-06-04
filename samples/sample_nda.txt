@@ -1,0 +1,30 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Mutual Non-Disclosure Agreement ("Agreement") is entered into as of {{effective_date}} by and between {{party_a_name}}, a {{party_a_entity_type}} organized under the laws of {{party_a_state}} ("Disclosing Party A"), and {{party_b_name}}, a {{party_b_entity_type}} organized under the laws of {{party_b_state}} ("Disclosing Party B").
+
+1. DEFINITION OF CONFIDENTIAL INFORMATION
+
+"Confidential Information" means any non-public information disclosed by either party to the other, whether orally, in writing, or in any other form.
+
+2. OBLIGATIONS
+
+Each party agrees to: (a) hold Confidential Information in strict confidence; (b) not disclose Confidential Information to any third party without prior written consent; and (c) use Confidential Information solely for the purpose of evaluating a potential business relationship.
+
+3. TERM
+
+This Agreement shall remain in effect for {{agreement_duration}} from the Effective Date, unless earlier terminated by either party upon {{termination_notice_days}} days written notice.
+
+4. GOVERNING LAW
+
+This Agreement shall be governed by and construed in accordance with the laws of the State of {{governing_law_state}}, without regard to conflict of law principles.
+
+5. ENTIRE AGREEMENT
+
+This Agreement constitutes the entire agreement between the parties concerning the subject matter hereof.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.
+
+{{party_a_name}}                          {{party_b_name}}
+By: _______________________               By: _______________________
+Name: {{party_a_signatory}}               Name: {{party_b_signatory}}
+Title: {{party_a_title}}                  Title: {{party_b_title}}

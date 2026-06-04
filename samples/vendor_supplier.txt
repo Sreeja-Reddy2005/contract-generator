@@ -1,0 +1,55 @@
+VENDOR AND SUPPLIER AGREEMENT
+
+This Vendor and Supplier Agreement ("Agreement") is entered into as of {{effective_date}} by and between {{company_name}} ("Company") and {{vendor_supplier_name}} ("Vendor/Supplier").
+
+1. GOODS AND SERVICES
+
+Vendor/Supplier shall provide the goods and/or services described in Schedule A in accordance with the specifications, quality standards, and delivery requirements agreed by the parties.
+
+2. PRICING AND PAYMENT
+
+Company shall pay Vendor/Supplier the amounts specified in Schedule B. Payment shall be due within {{payment_terms_days}} days following receipt of a valid invoice.
+
+3. STANDARD TERMS AND CONDITIONS
+
+Vendor/Supplier shall deliver goods and services in a professional and timely manner, comply with applicable laws and regulations, maintain all required licenses and permits, protect confidential information, maintain appropriate insurance coverage, meet agreed quality standards, and cooperate with Company in good faith.
+
+4. TERM
+
+This Agreement shall commence on {{effective_date}} and shall continue until {{termination_date}} unless terminated earlier in accordance with this Agreement.
+
+5. GOVERNING LAW
+
+This Agreement shall be governed by and construed in accordance with the laws of {{governing_law_state}}.
+
+OPTIONAL SCHEDULE A — GOODS AND SERVICES DESCRIPTION
+
+Vendor/Supplier shall provide the products and services described in this Schedule, including specifications, quantities, service requirements, and performance expectations.
+
+OPTIONAL SCHEDULE B — PRICING AND PAYMENT TERMS
+
+The parties shall agree upon pricing, invoicing procedures, payment methods, taxes, discounts, and payment deadlines.
+
+OPTIONAL SCHEDULE C — DELIVERY AND LOGISTICS REQUIREMENTS
+
+Vendor/Supplier shall comply with agreed delivery schedules, shipping requirements, packaging standards, and logistics procedures.
+
+OPTIONAL SCHEDULE D — QUALITY ASSURANCE REQUIREMENTS
+
+Vendor/Supplier shall maintain quality control procedures and ensure that all goods and services conform to agreed specifications.
+
+OPTIONAL SCHEDULE E — CONFIDENTIALITY AND DATA SECURITY
+
+Vendor/Supplier shall maintain confidentiality of Company information and implement reasonable administrative, technical, and physical safeguards.
+
+OPTIONAL SCHEDULE F — INSURANCE, WARRANTIES, AND SERVICE LEVELS
+
+Vendor/Supplier shall maintain insurance coverage, provide applicable warranties, and satisfy agreed service level commitments.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement.
+
+Company: {{company_name}}                Vendor/Supplier: {{vendor_supplier_name}}
+
+Signature: ___________________           Signature: ___________________
+
+Date: ________________________           Date: ________________________

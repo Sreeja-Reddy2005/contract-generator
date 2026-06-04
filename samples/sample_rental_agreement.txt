@@ -1,0 +1,44 @@
+RESIDENTIAL RENTAL AGREEMENT
+
+This Rental Agreement ("Agreement") is entered into as of {{effective_date}} by and between {{landlord_name}} ("Landlord") and {{tenant_name}} ("Tenant") for the property located at {{property_address}}.
+
+1. TERM AND RENT
+
+The tenancy shall commence on {{effective_date}} for a term of {{lease_term}}. Monthly rent of {{monthly_rent}} is due on the {{rent_due_day}} of each month.
+
+2. STANDARD TERMS AND CONDITIONS
+
+Tenant shall use the premises for residential purposes only. Tenant shall not sublease without written consent. Landlord shall maintain structural components. Tenant shall maintain the premises in good condition, ordinary wear and tear excepted.
+
+3. GOVERNING LAW
+
+This Agreement shall be governed by the laws of {{governing_law_state}}.
+
+OPTIONAL SCHEDULE A — UTILITIES AND BILLS
+
+Tenant shall be responsible for payment of electricity, water, gas, and other utilities unless otherwise agreed in writing. Electricity bill shall be paid by the {{utility_due_day}} of every month. Failure to pay utilities within {{utility_grace_days}} days may constitute a material breach.
+
+OPTIONAL SCHEDULE B — PET POLICY
+
+Pets are permitted only with prior written approval. Tenant is responsible for all pet-related damage, cleaning, and liability. An additional pet deposit of {{pet_deposit_amount}} may apply.
+
+OPTIONAL SCHEDULE C — FURNITURE AND FIXTURES
+
+Tenant accepts the furnished items listed in the inventory schedule. Tenant is responsible for furniture damage beyond ordinary wear and tear and shall not remove furnished items without consent.
+
+OPTIONAL SCHEDULE D — APPLIANCE MAINTENANCE
+
+Tenant shall perform routine appliance maintenance as specified by Landlord. Major repairs due to misuse shall be charged to Tenant.
+
+OPTIONAL SCHEDULE E — TAX AND CHARGE INCREASES
+
+Landlord may pass through approved tax or goods and services tax increases up to {{tax_increase_cap_percent}} percent annually with {{tax_notice_days}} days written notice.
+
+OPTIONAL SCHEDULE F — SECURITY DEPOSIT
+
+Tenant shall pay a security deposit of {{security_deposit_amount}}. Deposit shall be returned within {{deposit_return_days}} days after move-out, subject to lawful deductions.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement.
+
+Landlord: {{landlord_name}}          Tenant: {{tenant_name}}
+Signature: ___________________       Signature: ___________________
